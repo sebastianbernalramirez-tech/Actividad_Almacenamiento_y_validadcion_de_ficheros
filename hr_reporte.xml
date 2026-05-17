@@ -1,0 +1,132 @@
+<EmployeesReport xmlns="http://example.com/hr/employees_report">
+  <Employee EmployeeID="103">
+    <FirstName>Alexander</FirstName>
+    <LastName>James</LastName>
+    <Salary>9000</Salary>
+    <Department>
+      <DepartmentID>60</DepartmentID>
+      <DepartmentName>IT</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>IT_PROG</JobID>
+      <JobTitle>Programmer</JobTitle>
+    </Job>
+  </Employee>
+  <Employee EmployeeID="104">
+    <FirstName>Bruce</FirstName>
+    <LastName>Miller</LastName>
+    <Salary>6000</Salary>
+    <Department>
+      <DepartmentID>60</DepartmentID>
+      <DepartmentName>IT</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>IT_PROG</JobID>
+      <JobTitle>Programmer</JobTitle>
+    </Job>
+  </Employee>
+  <Employee EmployeeID="105">
+    <FirstName>David</FirstName>
+    <LastName>Williams</LastName>
+    <Salary>4800</Salary>
+    <Department>
+      <DepartmentID>60</DepartmentID>
+      <DepartmentName>IT</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>IT_PROG</JobID>
+      <JobTitle>Programmer</JobTitle>
+    </Job>
+  </Employee>
+  <Employee EmployeeID="106">
+    <FirstName>Valli</FirstName>
+    <LastName>Jackson</LastName>
+    <Salary>4800</Salary>
+    <Department>
+      <DepartmentID>60</DepartmentID>
+      <DepartmentName>IT</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>IT_PROG</JobID>
+      <JobTitle>Programmer</JobTitle>
+    </Job>
+  </Employee>
+  <Employee EmployeeID="107">
+    <FirstName>Diana</FirstName>
+    <LastName>Nguyen</LastName>
+    <Salary>4200</Salary>
+    <Department>
+      <DepartmentID>60</DepartmentID>
+      <DepartmentName>IT</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>IT_PROG</JobID>
+      <JobTitle>Programmer</JobTitle>
+    </Job>
+  </Employee>
+  <Employee EmployeeID="100">
+    <FirstName>Steven</FirstName>
+    <LastName>King</LastName>
+    <Salary>24000</Salary>
+    <Department>
+      <DepartmentID>90</DepartmentID>
+      <DepartmentName>Executive</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>AD_PRES</JobID>
+      <JobTitle>President</JobTitle>
+    </Job>
+  </Employee>
+  <Employee EmployeeID="101">
+    <FirstName>Neena</FirstName>
+    <LastName>Yang</LastName>
+    <Salary>17000</Salary>
+    <Department>
+      <DepartmentID>90</DepartmentID>
+      <DepartmentName>Executive</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>AD_VP</JobID>
+      <JobTitle>Administration Vice President</JobTitle>
+    </Job>
+  </Employee>
+  <Employee EmployeeID="102">
+    <FirstName>Lex</FirstName>
+    <LastName>Garcia</LastName>
+    <Salary>17000</Salary>
+    <Department>
+      <DepartmentID>90</DepartmentID>
+      <DepartmentName>Executive</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>AD_VP</JobID>
+      <JobTitle>Administration Vice President</JobTitle>
+    </Job>
+  </Employee>
+  <Employee EmployeeID="108">
+    <FirstName>Nancy</FirstName>
+    <LastName>Gruenberg</LastName>
+    <Salary>12008</Salary>
+    <Department>
+      <DepartmentID>100</DepartmentID>
+      <DepartmentName>Finance</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>FI_MGR</JobID>
+      <JobTitle>Finance Manager</JobTitle>
+    </Job>
+  </Employee>
+  <Employee EmployeeID="109">
+    <FirstName>Daniel</FirstName>
+    <LastName>Faviet</LastName>
+    <Salary>9000</Salary>
+    <Department>
+      <DepartmentID>100</DepartmentID>
+      <DepartmentName>Finance</DepartmentName>
+    </Department>
+    <Job>
+      <JobID>FI_ACCOUNT</JobID>
+      <JobTitle>Accountant</JobTitle>
+    </Job>
+  </Employee>
+</EmployeesReport>
